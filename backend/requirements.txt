@@ -1,0 +1,8 @@
+Django>=5.2,<6.1
+djangorestframework>=3.15,<4
+djangorestframework-simplejwt>=5.3,<6
+django-cors-headers>=4.4,<5
+python-dotenv>=1.0,<2
+# Pure-Python MySQL driver (installs everywhere, incl. Windows/XAMPP).
+# Only used when DB_ENGINE=mysql; SQLite needs nothing extra.
+PyMySQL>=1.1,<2
